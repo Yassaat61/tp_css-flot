@@ -1,19 +1,17 @@
-.conteneur {
-width: 400px;
+.container {
+display: flex;
 border: 2px solid #333;
-padding: 10px;
+margin-bottom: 20px;
+height: 220px;
 }
-.image {
-float: left; 
-width: 120px;
-height: 120px;
-margin-right: 10px;
+.item {
+background-color: #0097B2;
+color: white;
+padding: 20px;
+margin: 5px;
+text-align: center;
+}
 
-background-color: orange;
-}
-.texte {
-font-size: 16px;
-}
-.clear {
-clear: both; 
+.row {
+flex-direction: row;
 }
